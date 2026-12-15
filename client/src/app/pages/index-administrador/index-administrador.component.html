@@ -1,1 +1,76 @@
-<p>index-administrador works!</p>
+<main class="container my-4">
+  <h1 class="h3 mb-3">Panel de administración</h1>
+  <ul class="nav nav-pills mb-3">
+    <li class="nav-item"><button class="nav-link" [class.active]="pestana === 'equipos'" (click)="pestana = 'equipos'">Clubes</button></li>
+    <li class="nav-item"><button class="nav-link" [class.active]="pestana === 'jugadores'" (click)="pestana = 'jugadores'">Jugadores</button></li>
+    <li class="nav-item"><button class="nav-link" [class.active]="pestana === 'arbitros'" (click)="pestana = 'arbitros'">Árbitros</button></li>
+  </ul>
+
+  @if (pestana === 'equipos') {
+    <form class="row g-2 mb-3" (ngSubmit)="crear('equipos', nuevoEquipo)">
+      <div class="col-md"><input name="n" class="form-control" placeholder="Nombre" [(ngModel)]="nuevoEquipo.nombre" required></div>
+      <div class="col-md"><input name="c" class="form-control" placeholder="Competición" [(ngModel)]="nuevoEquipo.competicion"></div>
+      <div class="col-md"><input name="k" class="form-control" placeholder="Capitán" [(ngModel)]="nuevoEquipo.capitan"></div>
+      <div class="col-md-auto"><button class="btn btn-warning">Añadir</button></div>
+    </form>
+    <div class="table-responsive">
+      <table class="table table-striped">
+        <thead><tr><th>Club</th><th>Competición</th><th>Capitán</th><th></th></tr></thead>
+        <tbody>
+          @for (e of equipos; track e.id) {
+            <tr>
+              <td>{{ e.nombre }}</td><td>{{ e.competicion }}</td><td>{{ e.capitan }}</td>
+              <td><button class="btn btn-sm btn-danger" (click)="eliminar('equipos', e.id)">Borrar</button></td>
+            </tr>
+          }
+        </tbody>
+      </table>
+    </div>
+  }
+
+  @if (pestana === 'jugadores') {
+    <form class="row g-2 mb-3" (ngSubmit)="crear('jugadores', nuevoJugador)">
+      <div class="col-md"><input name="n" class="form-control" placeholder="Nombre" [(ngModel)]="nuevoJugador.nombre" required></div>
+      <div class="col-md"><input name="e" class="form-control" placeholder="Equipo" [(ngModel)]="nuevoJugador.equipo"></div>
+      <div class="col-md"><input name="p" class="form-control" placeholder="Posición" [(ngModel)]="nuevoJugador.posicion"></div>
+      <div class="col-md"><input name="a" type="number" class="form-control" placeholder="Edad" [(ngModel)]="nuevoJugador.edad"></div>
+      <div class="col-md-auto"><button class="btn btn-warning">Añadir</button></div>
+    </form>
+    <div class="table-responsive">
+      <table class="table table-striped">
+        <thead><tr><th>Nombre</th><th>Equipo</th><th>Posición</th><th>Edad</th><th></th></tr></thead>
+        <tbody>
+          @for (j of jugadores; track j.id) {
+            <tr>
+              <td>{{ j.nombre }}</td><td>{{ j.equipo }}</td><td>{{ j.posicion }}</td><td>{{ j.edad }}</td>
+              <td><button class="btn btn-sm btn-danger" (click)="eliminar('jugadores', j.id)">Borrar</button></td>
+            </tr>
+          }
+        </tbody>
+      </table>
+    </div>
+  }
+
+  @if (pestana === 'arbitros') {
+    <form class="row g-2 mb-3" (ngSubmit)="crear('arbitros', nuevoArbitro)">
+      <div class="col-md"><input name="n" class="form-control" placeholder="Nombre" [(ngModel)]="nuevoArbitro.nombre" required></div>
+      <div class="col-md"><input name="d" class="form-control" placeholder="Deporte" [(ngModel)]="nuevoArbitro.deporte"></div>
+      <div class="col-md"><input name="v" class="form-control" placeholder="Nivel" [(ngModel)]="nuevoArbitro.nivel"></div>
+      <div class="col-md"><input name="x" type="number" class="form-control" placeholder="Años de experiencia" [(ngModel)]="nuevoArbitro.experiencia"></div>
+      <div class="col-md-auto"><button class="btn btn-warning">Añadir</button></div>
+    </form>
+    <div class="table-responsive">
+      <table class="table table-striped">
+        <thead><tr><th>Nombre</th><th>Deporte</th><th>Nivel</th><th>Experiencia</th><th></th></tr></thead>
+        <tbody>
+          @for (a of arbitros; track a.id) {
+            <tr>
+              <td>{{ a.nombre }}</td><td>{{ a.deporte }}</td><td>{{ a.nivel }}</td><td>{{ a.experiencia }}</td>
+              <td><button class="btn btn-sm btn-danger" (click)="eliminar('arbitros', a.id)">Borrar</button></td>
+            </tr>
+          }
+        </tbody>
+      </table>
+    </div>
+  }
+</main>

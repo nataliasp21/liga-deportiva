@@ -1,1 +1,21 @@
-<p>index-capitan works!</p>
+<main class="container my-4">
+  <h1 class="h3">Panel del capitan/a, {{ sesion?.usuario }}</h1>
+  @if (ficha) {
+    <div class="card my-3">
+      <div class="card-body">
+        <h2 class="h5">Mi equipo</h2>
+        <p class="mb-0">Equipo: {{ ficha.equipo || 'sin equipo' }} · Posición: {{ ficha.posicion || 'sin definir' }} · Edad: {{ ficha.edad || 'sin definir' }}</p>
+      </div>
+    </div>
+    <h2 class="h5">Mi equipo</h2>
+    <ul class="list-group">
+      @for (j of companeros; track j.id) {
+        <li class="list-group-item">{{ j.nombre }} ({{ j.posicion || 'sin posición' }})</li>
+      } @empty {
+        <li class="list-group-item">Todavía no hay jugadores en tu equipo.</li>
+      }
+    </ul>
+  } @else {
+    <p>Todavía no tienes ficha de jugador.</p>
+  }
+</main>

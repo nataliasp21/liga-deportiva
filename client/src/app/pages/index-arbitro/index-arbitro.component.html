@@ -1,1 +1,13 @@
-<p>index-arbitro works!</p>
+<main class="container my-4">
+  <h1 class="h3">Bienvenido, {{ sesion?.usuario }}</h1>
+  @if (ficha) {
+    <div class="card my-3">
+      <div class="card-body">
+        <h2 class="h5">Mi ficha de árbitro</h2>
+        <p class="mb-0">Deporte: {{ ficha.deporte || 'sin definir' }} · Nivel: {{ ficha.nivel || 'sin definir' }} · Experiencia: {{ ficha.experiencia ?? 'sin definir' }} años</p>
+      </div>
+    </div>
+  } @else {
+    <p>Todavía no tienes ficha de árbitro.</p>
+  }
+</main>
