@@ -1,1 +1,92 @@
-<p>clasificaciones works!</p>
+<main class="container my-5">
+        <h1>Clasificaciones</h1>
+        <!--Filtro por competición-->
+        <ul class="nav nav-pills mb-4" role="tablist">
+            <li class="nav-item" role="presentation">
+                <button class="nav-link active" data-bs-toggle="pill" data-bs-target="#cl-futbol" type="button" role="tab">Fútbol sala</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" data-bs-toggle="pill" data-bs-target="#cl-baloncesto" type="button" role="tab">Baloncesto</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" data-bs-toggle="pill" data-bs-target="#cl-tenis" type="button" role="tab">Tenis</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" data-bs-toggle="pill" data-bs-target="#cl-balonmano" type="button" role="tab">Balonmano</button>
+            </li>
+        </ul>
+
+        <div class="tab-content">
+            <!--Fútbol Sala Clasificación-->
+            <div class="tab-pane fade show active" id="cl-futbol" role="tabpanel">
+                <div class="table-responsive">
+                    <table class="table table-striped align-middle text-center">
+                        <thead class="table-dark">
+                            <tr><th>#</th><th class="text-start">Equipo</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>Pts</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>1</td><td class="text-start">Los Full Stack FC</td><td>3</td><td>2</td><td>0</td><td>1</td><td>9</td><td>5</td><td class="fw-bold">6</td></tr>
+                            <tr><td>2</td><td class="text-start">Pista y Código</td><td>3</td><td>1</td><td>2</td><td>0</td><td>8</td><td>7</td><td class="fw-bold">5</td></tr>
+                            <tr><td>3</td><td class="text-start">Ctrl + Alt + Gol</td><td>3</td><td>1</td><td>1</td><td>1</td><td>5</td><td>6</td><td class="fw-bold">4</td></tr>
+                            <tr><td>4</td><td class="text-start">Los Bug Busters</td><td>3</td><td>0</td><td>1</td><td>2</td><td>3</td><td>7</td><td class="fw-bold">1</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="small text-muted">Victoria= 3 puntos, empate = 1, derrota = 0</p>
+            </div>
+
+            <!--Baloncesto Clasificación-->
+            <div class="tab-pane fade show" id="cl-baloncesto" role="tabpanel">
+                <div class="table-responsive">
+                    <table class="table table-striped align-middle text-center">
+                        <thead class="table-dark">
+                            <tr><th>#</th><th class="text-start">Equipo</th><th>PJ</th><th>G</th><th>P</th><th>PF</th><th>PC</th><th>Pts</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>1</td><td class="text-start">Los Full Stack FC</td><td>3</td><td>2</td><td>1</td><td>244</td><td>213</td><td class="fw-bold">6</td></tr>
+                            <tr><td>2</td><td class="text-start">Pista y Código</td><td>3</td><td>2</td><td>1</td><td>218</td><td>232</td><td class="fw-bold">4</td></tr>
+                            <tr><td>3</td><td class="text-start">Ctrl + Alt + Gol</td><td>3</td><td>1</td><td>2</td><td>241</td><td>229</td><td class="fw-bold">4</td></tr>
+                            <tr><td>4</td><td class="text-start">Los Bug Busters</td><td>3</td><td>1</td><td>2</td><td>209</td><td>238</td><td class="fw-bold">3</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="small text-muted">Victoria= 2 puntos, derrota = 1. PF = puntos a favor, PC = puntos en contra. Desempate por diferencia de puntos.</p>
+            </div>
+
+            <!--Tenis Clasificación-->
+            <div class="tab-pane fade show" id="cl-tenis" role="tabpanel">
+                <div class="table-responsive">
+                    <table class="table table-striped align-middle text-center">
+                        <thead class="table-dark">
+                            <tr><th>#</th><th class="text-start">Equipo</th><th>PJ</th><th>G</th><th>P</th><th>SG</th><th>SP</th><th>Pts</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>1</td><td class="text-start">Los Full Stack FC</td><td>3</td><td>2</td><td>1</td><td>4</td><td>2</td><td class="fw-bold">5</td></tr>
+                            <tr><td>2</td><td class="text-start">Pista y Código</td><td>3</td><td>2</td><td>1</td><td>5</td><td>3</td><td class="fw-bold">5</td></tr>
+                            <tr><td>3</td><td class="text-start">Ctrl + Alt + Gol</td><td>3</td><td>2</td><td>1</td><td>3</td><td>4</td><td class="fw-bold">5</td></tr>
+                            <tr><td>4</td><td class="text-start">Los Bug Busters</td><td>3</td><td>0</td><td>3</td><td>2</td><td>5</td><td class="fw-bold">3</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="small text-muted">Victoria= 2 puntos, derrota = 1. SG = sets ganados, SP sets perdidos</p>
+            </div>
+
+            <!--Balonmano Clasificación-->
+            <div class="tab-pane fade show" id="cl-balonmano" role="tabpanel">
+                <div class="table-responsive">
+                    <table class="table table-striped align-middle text-center">
+                        <thead class="table-dark">
+                            <tr><th>#</th><th class="text-start">Equipo</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>Pts</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>1</td><td class="text-start">Los Full Stack FC</td><td>3</td><td>2</td><td>0</td><td>1</td><td>71</td><td>60</td><td class="fw-bold">6</td></tr>
+                            <tr><td>2</td><td class="text-start">Pista y Código</td><td>3</td><td>1</td><td>2</td><td>0</td><td>66</td><td>63</td><td class="fw-bold">5</td></tr>
+                            <tr><td>3</td><td class="text-start">Ctrl + Alt + Gol</td><td>3</td><td>0</td><td>2</td><td>1</td><td>59</td><td>62</td><td class="fw-bold">2</td></tr>
+                            <tr><td>4</td><td class="text-start">Los Bug Busters</td><td>3</td><td>0</td><td>1</td><td>2</td><td>56</td><td>67</td><td class="fw-bold">1</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="small text-muted">Victoria= 3 puntos, empate = 1, derrota = 0</p>
+            </div>
+        </div>
+    </main>

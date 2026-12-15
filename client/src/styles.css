@@ -1,1 +1,72 @@
-/* You can add global styles to this file, and also import other style files */
+
+/*Animación del menú desplegable*/
+.dropdown-menu.show {
+    animation: aparecer 0.25s ease;
+}
+@keyframes aparecer {
+    from { opacity: 0; transform: translateY(-10px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+/*Hero de la página de inicio*/
+.hero {
+    background: linear-gradient(135deg, #0b2545, #13427a);
+}
+
+/*Noticias del carrusel*/
+.noticia {
+    color: white;
+    min-height: 260px;
+}
+/*Color de fondo distinto para cada noticia*/
+.noticia-1 { background-color: #0b2545; }
+.noticia-2 { background-color: #c2410c; }
+.noticia-3 { background-color: #14532d; }
+
+/*Contenido de cada noticia.*/
+.noticia .contenido {
+    padding: 3rem 18% 4rem 18%;
+}
+
+.noticia .btn {
+    position: relative;
+    z-index: 2;
+    margin-top: 1rem;
+}
+
+/*Efecto hover en los botones*/
+.btn {
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+.btn:hover {
+    transform: scale(1.06);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.25);
+}
+
+/*Efecto hover en las cards de competiciones, equipos y jugadores*/
+.card-competicion {
+    transition: transform 0.25s, box-shadow 0.25s;
+}
+.card-competicion:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2) !important;
+}
+
+/*Filtros por competición*/
+.nav-pills .nav-link {
+    color: #0b2545;
+}
+.nav-pills .nav-link.active {
+    background-color: #0b2545;
+    color: white;
+}
+
+/*Query noticias compactas */
+@media (max-width: 576px) {
+    .hero h1 {
+        font-size: 2rem;
+    }
+    .noticia .contenido {
+        padding: 2rem 15% 3rem 15%;
+    }
+}

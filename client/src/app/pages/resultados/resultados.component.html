@@ -1,1 +1,101 @@
-<p>resultados works!</p>
+ <main class="container my-5">
+        <h1>Resultados</h1>
+        <!--Filtro por competición-->
+        <ul class="nav nav-pills mb-4" role="tablist">
+            <li class="nav-item" role="presentation">
+                <button class="nav-link active" data-bs-toggle="pill" data-bs-target="#re-futbol" type="button" role="tab">Fútbol sala</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" data-bs-toggle="pill" data-bs-target="#re-baloncesto" type="button" role="tab">Baloncesto</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" data-bs-toggle="pill" data-bs-target="#re-tenis" type="button" role="tab">Tenis</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" data-bs-toggle="pill" data-bs-target="#re-balonmano" type="button" role="tab">Balonmano</button>
+            </li>
+        </ul>
+
+        <div class="tab-content">
+
+            <!--Resultados Fútbol Sala-->
+            <div class="tab-pane fade show active" id="re-futbol" role="tabpanel">
+                <div class="table-responsive">
+                    <table class="table table-striped align-middle">
+                        <thead class="table-dark">
+                            <tr><th>Jornada</th><th>Local</th><th class="text-center">Resultado</th><th>Visitante</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>1</td><td>Los Full Stack FC</td><td class="text-center fw-bold">3 - 1 </td><td>Ctrl + Alt + Gol</td></tr>
+                            <tr><td>1</td><td>Los Bug Busters</td><td class="text-center fw-bold">2 - 2 </td><td>Pista y Código</td></tr>
+                            <tr><td>2</td><td>Ctrl + Alt + Gol</td><td class="text-center fw-bold">1 - 0 </td><td>Los Bug Busters</td></tr>
+                            <tr><td>2</td><td>Los Full Stack FC</td><td class="text-center fw-bold">2 - 3 </td><td>Pista y Código</td></tr>
+                            <tr><td>3</td><td>Pista y Código</td><td class="text-center fw-bold">3 - 3</td><td>Ctrl + Alt + Gol</td></tr>
+                            <tr><td>3</td><td>Los Full Stack FC</td><td class="text-center fw-bold">4 - 1</td><td>Los Bug Busters</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!--Resultados Baloncesto-->
+            <div class="tab-pane fade show" id="re-baloncesto" role="tabpanel">
+                <div class="table-responsive">
+                    <table class="table table-striped align-middle">
+                        <thead class="table-dark">
+                            <tr><th>Jornada</th><th>Local</th><th class="text-center">Resultado</th><th>Visitante</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>1</td><td>Los Full Stack FC</td><td class="text-center fw-bold">78 - 65</td><td>Ctrl + Alt + Gol</td></tr>
+                            <tr><td>1</td><td>Los Bug Busters</td><td class="text-center fw-bold">73 - 72</td><td>Pista y Código</td></tr>
+                            <tr><td>2</td><td>Ctrl + Alt + Gol</td><td class="text-center fw-bold">85 - 69</td><td>Los Bug Busters</td></tr>
+                            <tr><td>2</td><td>Los Full Stack FC</td><td class="text-center fw-bold">74 - 81</td><td>Pista y Código</td></tr>
+                            <tr><td>3</td><td>Pista y Código</td><td class="text-center fw-bold">88 - 88</td><td>Ctrl + Alt + Gol</td></tr>
+                            <tr><td>3</td><td>Los Full Stack FC</td><td class="text-center fw-bold">92 - 67</td><td>Los Bug Busters</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!--Resultados Tenis-->
+            <div class="tab-pane fade show" id="re-tenis" role="tabpanel">
+                <div class="table-responsive">
+                    <table class="table table-striped align-middle">
+                        <thead class="table-dark">
+                            <tr><th>Jornada</th><th>Local</th><th class="text-center">Resultado</th><th>Visitante</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>1</td><td>Los Full Stack FC</td><td class="text-center fw-bold">2 - 0</td><td>Ctrl + Alt + Gol</td></tr>
+                            <tr><td>1</td><td>Los Bug Busters</td><td class="text-center fw-bold">2 - 1</td><td>Pista y Código</td></tr>
+                            <tr><td>2</td><td>Ctrl + Alt + Gol</td><td class="text-center fw-bold">1 - 2</td><td>Los Bug Busters</td></tr>
+                            <tr><td>2</td><td>Los Full Stack FC</td><td class="text-center fw-bold">0 - 2</td><td>Pista y Código</td></tr>
+                            <tr><td>3</td><td>Pista y Código</td><td class="text-center fw-bold">2 - 1</td><td>Ctrl + Alt + Gol</td></tr>
+                            <tr><td>3</td><td>Los Full Stack FC</td><td class="text-center fw-bold">2 - 0</td><td>Los Bug Busters</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!--Resultados Balonmano-->
+            <div class="tab-pane fade show" id="re-balonmano" role="tabpanel">
+                <div class="table-responsive">
+                    <table class="table table-striped align-middle">
+                        <thead class="table-dark">
+                            <tr><th>Jornada</th><th>Local</th><th class="text-center">Resultado</th><th>Visitante</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>1</td><td>Los Full Stack FC</td><td class="text-center fw-bold">24 - 18</td><td>Ctrl + Alt + Gol</td></tr>
+                            <tr><td>1</td><td>Los Bug Busters</td><td class="text-center fw-bold">21 - 21</td><td>Pista y Código</td></tr>
+                            <tr><td>2</td><td>Ctrl + Alt + Gol</td><td class="text-center fw-bold">19 - 16</td><td>Los Bug Busters</td></tr>
+                            <tr><td>2</td><td>Los Full Stack FC</td><td class="text-center fw-bold">20 - 23</td><td>Pista y Código</td></tr>
+                            <tr><td>3</td><td>Pista y Código</td><td class="text-center fw-bold">22 - 22</td><td>Ctrl + Alt + Gol</td></tr>
+                            <tr><td>3</td><td>Los Full Stack FC</td><td class="text-center fw-bold">27 - 19</td><td>Los Bug Busters</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+        </div>
+
+
+
+    </main>

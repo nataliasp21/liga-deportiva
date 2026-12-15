@@ -1,1 +1,38 @@
-<p>menu works!</p>
+<!-- NAVBAR: barra de navegación responsive -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" routerLink="/"> Liga Deportiva </a>
+            <!-- Botón hamburguesa: solo se ve en pantallas pequeñas -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú">
+                <span class="navbar-toggler-icon"></span>    
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <!-- Enlaces a las 7 secciones. La clase "active" marca la página actual -->
+                    <li class="nav-item"> <a class="nav-link active" routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}" >Inicio</a></li>
+                    <li class="nav-item"> <a class="nav-link" routerLink="/equipos" routerLinkActive="active">Equipos</a></li>
+                    <li class="nav-item"> <a class="nav-link" routerLink="/resultados" routerLinkActive="active">Resultados</a></li>
+                    <li class="nav-item"> <a class="nav-link" routerLink="/clasificaciones" routerLinkActive="active">Clasificaciones</a></li>
+                    <li class="nav-item"> <a class="nav-link" routerLink="/jugadores" routerLinkActive="active">Jugadores</a></li>
+                    <li class="nav-item"> <a class="nav-link" routerLink="/arbitros" routerLinkActive="active">Árbitros</a></li>
+                    <li class="nav-item"> <a class="nav-link" routerLink="/contacto" routerLinkActive="active">Contacto</a></li>
+                     <!-- Menú desplegable de deportes -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Deportes</a>
+                        <ul class="dropdown-menu dropdown-menu-end">
+                            <li><a class="dropdown-item" routerLink="/clasificaciones">Fútbol sala</a></li>
+                            <li><a class="dropdown-item" routerLink="/clasificaciones">Baloncesto</a></li>
+                            <li><a class="dropdown-item" routerLink="/clasificaciones">Tenis</a></li>
+                            <li><a class="dropdown-item" routerLink="/clasificaciones">Balonmano</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" routerLink="/login" routerLinkActive="active">Iniciar sesión</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" routerLink="/registro" routerLinkActive="active">Registro</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>

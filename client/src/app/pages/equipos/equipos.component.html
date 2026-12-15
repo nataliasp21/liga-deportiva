@@ -1,1 +1,365 @@
-<p>equipos works!</p>
+<main class="container my-5">
+        <h1>Equipos</h1>
+        <ul class="nav nav-pills mb-4" role="tablist">
+            <li class="nav-item" role="presentation">
+                <button class="nav-link active" data-bs-toggle="pill" data-bs-target="#eq-futbol" type="button" role="tab">Fútbol sala</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" data-bs-toggle="pill" data-bs-target="#eq-baloncesto" type="button" role="tab">Baloncesto</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" data-bs-toggle="pill" data-bs-target="#eq-tenis" type="button" role="tab">Tenis</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" data-bs-toggle="pill" data-bs-target="#eq-balonmano" type="button" role="tab">Balonmano</button>
+            </li>
+        </ul>
+
+        <!--Paneles-->
+        <div class="tab-content">
+            <!--Panel fútbol sala-->
+            <div class="tab-pane fade show active" id="eq-futbol" role="tabpanel">
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
+
+                    <!--Equipo 1-->
+                    <div class="col">
+                        <div class="card card-competicion h-100 shadow-sm">
+                            <div class="card-body">
+                                <h5 class="card-title">Los Full Stack FC</h5>
+                                <p class="card-text mb-2"><strong>Capitán: </strong> Alejandro Romero</p>
+                                <!--Al pulsar se despliega la plantilla-->
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="collapse" data-bs-target="#fs-LosFullStackFC">Ver plantilla</button>
+                                <div class="collapse mt-3" id="fs-LosFullStackFC">
+                                    <ul class="list-group list-group-flush">
+                                        <li class="list-group-item"> Alejandro Romero (capitán) - Pivot</li>
+                                        <li class="list-group-item"> Lucía Fernández - Ala</li>
+                                        <li class="list-group-item"> Daniel González - Portero</li>
+                                        <li class="list-group-item"> Marta Sánchez - Cierre</li>
+                                        <li class="list-group-item"> Pablo Jiménez - Ala</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!--Equipo 2-->
+                    <div class="col">
+                        <div class="card card-competicion h-100 shadow-sm">
+                            <div class="card-body">
+                                <h5 class="card-title">Ctrl + Alt + Gol</h5>
+                                <p class="card-text mb-2"><strong>Capitana: </strong> Alba Martín</p>
+                                <!--Al pulsar se despliega la plantilla-->
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="collapse" data-bs-target="#fs-CtrlAltGol">Ver plantilla</button>
+                                <div class="collapse mt-3" id="fs-CtrlAltGol">
+                                    <ul class="list-group list-group-flush">
+                                        <li class="list-group-item"> Alba Martín (capitana) - Cierre</li>
+                                        <li class="list-group-item"> Javier Morales - Ala</li>
+                                        <li class="list-group-item"> Sergio Navarro - Portero</li>
+                                        <li class="list-group-item"> Claudia Ruiz - Cierre</li>
+                                        <li class="list-group-item"> Mario Castillo - Ala</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!--Equipo 3-->
+                    <div class="col">
+                        <div class="card card-competicion h-100 shadow-sm">
+                            <div class="card-body">
+                                <h5 class="card-title">Los Bug Busters</h5>
+                                <p class="card-text mb-2"><strong>Capitán: </strong> Hugo Pérez</p>
+                                <!--Al pulsar se despliega la plantilla-->
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="collapse" data-bs-target="#fs-LosBugBusters">Ver plantilla</button>
+                                <div class="collapse mt-3" id="fs-LosBugBusters">
+                                    <ul class="list-group list-group-flush">
+                                        <li class="list-group-item"> Hugo Pérez (capitán) - Cierre</li>
+                                        <li class="list-group-item"> Paula Medina - Ala</li>
+                                        <li class="list-group-item"> Adrián López - Portero</li>
+                                        <li class="list-group-item"> Natalia Reyes - Cierre</li>
+                                        <li class="list-group-item"> Carlos Vega - Ala</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!--Equipo 4-->
+                    <div class="col">
+                        <div class="card card-competicion h-100 shadow-sm">
+                            <div class="card-body">
+                                <h5 class="card-title">Pista y Código</h5>
+                                <p class="card-text mb-2"><strong>Capitana: </strong> Irene Campos</p>
+                                <!--Al pulsar se despliega la plantilla-->
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="collapse" data-bs-target="#fs-PistayCodigo">Ver plantilla</button>
+                                <div class="collapse mt-3" id="fs-PistayCodigo">
+                                    <ul class="list-group list-group-flush">
+                                        <li class="list-group-item"> Irene Campos (capitana) - Cierre</li>
+                                        <li class="list-group-item"> Diego Serrano - Ala</li>
+                                        <li class="list-group-item"> Álvaro Ortega - Portero</li>
+                                        <li class="list-group-item"> Valeria Castro - Cierre</li>
+                                        <li class="list-group-item"> Marcos León - Ala</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!--Panel baloncesto-->
+            <div class="tab-pane fade" id="eq-baloncesto" role="tabpanel">
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
+                <!--Equipo 1-->
+                    <div class="col">
+                        <div class="card card-competicion h-100 shadow-sm">
+                            <div class="card-body">
+                                <h5 class="card-title">Los Full Stack FC</h5>
+                                <p class="card-text mb-2"><strong>Capitán: </strong> Daniel Herrera</p>
+                                <!--Al pulsar se despliega la plantilla-->
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="collapse" data-bs-target="#bc-LosFullStackFC">Ver plantilla</button>
+                                <div class="collapse mt-3" id="bc-LosFullStackFC">
+                                    <ul class="list-group list-group-flush">
+                                        <li class="list-group-item"> Daniel Herrera (capitán) - Pivot</li>
+                                        <li class="list-group-item"> Carla Sánchez - Alero</li>
+                                        <li class="list-group-item"> Miguel Torres - Escolta</li>
+                                        <li class="list-group-item"> Laura Romero - Base</li>
+                                        <li class="list-group-item"> Iván Delgado - Ala</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!--Equipo 2-->
+                    <div class="col">
+                        <div class="card card-competicion h-100 shadow-sm">
+                            <div class="card-body">
+                                <h5 class="card-title">Ctrl + Alt + Gol</h5>
+                                <p class="card-text mb-2"><strong>Capitán: </strong> Nicolás Flores</p>
+                                <!--Al pulsar se despliega la plantilla-->
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="collapse" data-bs-target="#bc-CtrlAltGol">Ver plantilla</button>
+                                <div class="collapse mt-3" id="bc-CtrlAltGol">
+                                    <ul class="list-group list-group-flush">
+                                        <li class="list-group-item"> Nicolás Flores (capitán) - Pivot</li>
+                                        <li class="list-group-item"> Sara Jiménez - Alero</li>
+                                        <li class="list-group-item"> Gabriel Moreno - Escolta</li>
+                                        <li class="list-group-item"> Noelia Martín - Base</li>
+                                        <li class="list-group-item"> Rubén Castillo - Ala</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!--Equipo 3-->
+                    <div class="col">
+                        <div class="card card-competicion h-100 shadow-sm">
+                            <div class="card-body">
+                                <h5 class="card-title">Los Bug Busters</h5>
+                                <p class="card-text mb-2"><strong>Capitán: </strong> Manuel Reyes</p>
+                                <!--Al pulsar se despliega la plantilla-->
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="collapse" data-bs-target="#bc-LosBugBusters">Ver plantilla</button>
+                                <div class="collapse mt-3" id="bc-LosBugBusters">
+                                    <ul class="list-group list-group-flush">
+                                        <li class="list-group-item"> Manuel Reyes (capitán) - Pivot</li>
+                                        <li class="list-group-item"> Ainhoa Vidal - Alero</li>
+                                        <li class="list-group-item"> Eric Navarro - Escolta</li>
+                                        <li class="list-group-item"> Julia Medina - Base</li>
+                                        <li class="list-group-item"> Samuel Ortiz - Ala</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!--Equipo 4-->
+                    <div class="col">
+                        <div class="card card-competicion h-100 shadow-sm">
+                            <div class="card-body">
+                                <h5 class="card-title">Pista y Código</h5>
+                                <p class="card-text mb-2"><strong>Capitán: </strong> David Molina</p>
+                                <!--Al pulsar se despliega la plantilla-->
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="collapse" data-bs-target="#bc-PistayCodigo">Ver plantilla</button>
+                                <div class="collapse mt-3" id="bc-PistayCodigo">
+                                    <ul class="list-group list-group-flush">
+                                        <li class="list-group-item"> David Molina (capitán) - Pivot</li>
+                                        <li class="list-group-item"> Candela León - Alero</li>
+                                        <li class="list-group-item"> Alejandro Vega - Escolta</li>
+                                        <li class="list-group-item"> Nerea Fernández - Base</li>
+                                        <li class="list-group-item"> Bruno Castro - Ala</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!--Panel tenis-->
+            <div class="tab-pane fade" id="eq-tenis" role="tabpanel">
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
+                <!--Equipo 1-->
+                    <div class="col">
+                        <div class="card card-competicion h-100 shadow-sm">
+                            <div class="card-body">
+                                <h5 class="card-title">Los Full Stack FC</h5>
+                                <p class="card-text mb-2"><strong>Capitán: </strong> Adrián Romero</p>
+                                <!--Al pulsar se despliega la plantilla-->
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="collapse" data-bs-target="#tn-LosFullStackFC">Ver plantilla</button>
+                                <div class="collapse mt-3" id="tn-LosFullStackFC">
+                                    <ul class="list-group list-group-flush">
+                                        <li class="list-group-item"> Adrián Romero (capitán) - Drive</li>
+                                        <li class="list-group-item"> Martina López - Revés</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!--Equipo 2-->
+                    <div class="col">
+                        <div class="card card-competicion h-100 shadow-sm">
+                            <div class="card-body">
+                                <h5 class="card-title">Ctrl + Alt + Gol</h5>
+                                <p class="card-text mb-2"><strong>Capitán: </strong> Pablo Herrera</p>
+                                <!--Al pulsar se despliega la plantilla-->
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="collapse" data-bs-target="#tn-CtrlAltGol">Ver plantilla</button>
+                                <div class="collapse mt-3" id="tn-CtrlAltGol">
+                                    <ul class="list-group list-group-flush">
+                                        <li class="list-group-item"> Pablo Herrera (capitán) - Drive</li>
+                                        <li class="list-group-item"> Daniela Ruiz - Revés</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!--Equipo 3-->
+                    <div class="col">
+                        <div class="card card-competicion h-100 shadow-sm">
+                            <div class="card-body">
+                                <h5 class="card-title">Los Bug Busters</h5>
+                                <p class="card-text mb-2"><strong>Capitán: </strong> Álvaro Sánchez</p>
+                                <!--Al pulsar se despliega la plantilla-->
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="collapse" data-bs-target="#tn-LosBugBusters">Ver plantilla</button>
+                                <div class="collapse mt-3" id="tn-LosBugBusters">
+                                    <ul class="list-group list-group-flush">
+                                        <li class="list-group-item"> Álvaro Sánchez (capitán) - Drive</li>
+                                        <li class="list-group-item"> Vega Morales - Revés</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!--Equipo 4-->
+                    <div class="col">
+                        <div class="card card-competicion h-100 shadow-sm">
+                            <div class="card-body">
+                                <h5 class="card-title">Pista y Código</h5>
+                                <p class="card-text mb-2"><strong>Capitán: </strong> Gonzalo Martín</p>
+                                <!--Al pulsar se despliega la plantilla-->
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="collapse" data-bs-target="#tn-PistayCodigo">Ver plantilla</button>
+                                <div class="collapse mt-3" id="tn-PistayCodigo">
+                                    <ul class="list-group list-group-flush">
+                                        <li class="list-group-item"> Gonzalo Martín (capitán) - Drive</li>
+                                        <li class="list-group-item"> Elsa Navarro - Revés</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!--Panel balonmano-->
+            <div class="tab-pane fade" id="eq-balonmano" role="tabpanel">
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
+                <!--Equipo 1-->
+                    <div class="col">
+                        <div class="card card-competicion h-100 shadow-sm">
+                            <div class="card-body">
+                                <h5 class="card-title">Los Full Stack FC</h5>
+                                <p class="card-text mb-2"><strong>Capitán: </strong> Sergio Romero</p>
+                                <!--Al pulsar se despliega la plantilla-->
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="collapse" data-bs-target="#bm-LosFullStackFC">Ver plantilla</button>
+                                <div class="collapse mt-3" id="bm-LosFullStackFC">
+                                    <ul class="list-group list-group-flush">
+                                        <li class="list-group-item"> Sergio Romero (capitán) - Pivote</li>
+                                        <li class="list-group-item"> Valeria Fernández - Extremo</li>
+                                        <li class="list-group-item"> Carlos Jiménez - Portero</li>
+                                        <li class="list-group-item"> Carmen Navarro - Central</li>
+                                        <li class="list-group-item"> Diego Martín - Lateral</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!--Equipo 2-->
+                    <div class="col">
+                        <div class="card card-competicion h-100 shadow-sm">
+                            <div class="card-body">
+                                <h5 class="card-title">Ctrl + Alt + Gol</h5>
+                                <p class="card-text mb-2"><strong>Capitán: </strong> Marcos Herrera</p>
+                                <!--Al pulsar se despliega la plantilla-->
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="collapse" data-bs-target="#bm-CtrlAltGol">Ver plantilla</button>
+                                <div class="collapse mt-3" id="bm-CtrlAltGol">
+                                    <ul class="list-group list-group-flush">
+                                        <li class="list-group-item"> Marcos Herrera (capitán) - Pivote</li>
+                                        <li class="list-group-item"> Paula Ortega - Extremo</li>
+                                        <li class="list-group-item"> Héctor Molina - Portero</li>
+                                        <li class="list-group-item"> Natalia Sánchez - Central</li>
+                                        <li class="list-group-item"> Victor Reyes - Lateral</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!--Equipo 3-->
+                    <div class="col">
+                        <div class="card card-competicion h-100 shadow-sm">
+                            <div class="card-body">
+                                <h5 class="card-title">Los Bug Busters</h5>
+                                <p class="card-text mb-2"><strong>Capitán: </strong> Raúl Medina</p>
+                                <!--Al pulsar se despliega la plantilla-->
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="collapse" data-bs-target="#bm-LosBugBusters">Ver plantilla</button>
+                                <div class="collapse mt-3" id="bm-LosBugBusters">
+                                    <ul class="list-group list-group-flush">
+                                        <li class="list-group-item"> Raúl Medina (capitán) - Pivote</li>
+                                        <li class="list-group-item"> Irene Díaz - Extremo</li>
+                                        <li class="list-group-item"> Fernando Ruiz - Portero</li>
+                                        <li class="list-group-item"> Claudia Campos - Central</li>
+                                        <li class="list-group-item"> Óscar Vega - Lateral</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!--Equipo 4-->
+                    <div class="col">
+                        <div class="card card-competicion h-100 shadow-sm">
+                            <div class="card-body">
+                                <h5 class="card-title">Pista y Código</h5>
+                                <p class="card-text mb-2"><strong>Capitán: </strong> Antonio Moreno</p>
+                                <!--Al pulsar se despliega la plantilla-->
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="collapse" data-bs-target="#bm-PistayCodigo">Ver plantilla</button>
+                                <div class="collapse mt-3" id="bm-PistayCodigo">
+                                    <ul class="list-group list-group-flush">
+                                        <li class="list-group-item"> Antonio Moreno (capitán) - Pivote</li>
+                                        <li class="list-group-item"> Andrea Pérez - Extremo</li>
+                                        <li class="list-group-item"> Ismael Torres - Portero</li>
+                                        <li class="list-group-item"> Marta Flores - Central</li>
+                                        <li class="list-group-item"> Cristian Ortiz - Lateral</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>

@@ -1,1 +1,269 @@
-<p>inicio works!</p>
+
+<main>
+        <!-- Eslogan y botón de acceso rápido-->
+        <section class="hero text-center text-white py-5">
+            <div class="container py-4">
+            <h1 class="display-4 fw-bold">Toda tu liga en un solo lugar</h1>
+            <p class="lead">La liga deportiva del instituto</p>
+            <!-- Botón de acceso rápido a las clasificaciones -->
+            <a routerLink="/clasificaciones" class="btn btn-warning btn-lg">Ver clasificaciones</a>
+            </div>
+        </section>
+
+        <!-- CARRUSEL-->
+        <section class="container my-5">
+            <h2 class="mb-3">Noticias recientes</h2>
+
+            <div id="carruselNoticias" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner rounded">
+
+                <!-- Noticia 1 -->
+                <div class="carousel-item active noticia noticia-1">
+                <div class="contenido">
+                    <h3>Arranca la temporada</h3>
+                    <p>Cuatro competiciones y decenas de equipos listos para jugar.</p>
+                    <button class="btn btn-light" data-bs-toggle="modal" data-bs-target="#noticia1">Leer más</button>
+                </div>
+                </div>
+
+                <!-- Noticia 2 -->
+                <div class="carousel-item noticia noticia-2">
+                <div class="contenido">
+                    <h3>Abierta la inscripción</h3>
+                    <p>Apunta a tu equipo antes del lunes.</p>
+                    <button class="btn btn-light" data-bs-toggle="modal" data-bs-target="#noticia2">Leer más</button>
+                </div>
+                </div>
+
+                <!-- Noticia 3 -->
+                <div class="carousel-item noticia noticia-3">
+                <div class="contenido">
+                    <h3>Nuevo reglamento</h3>
+                    <p>Respeto a rivales y árbitros, tanto jugadores como afición.</p>
+                    <button class="btn btn-light" data-bs-toggle="modal" data-bs-target="#noticia3">Leer más</button>
+                </div>
+                </div>
+
+            </div>
+
+            <!-- Flechas para pasar de noticia manualmente -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#carruselNoticias" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span><span class="visually-hidden">Anterior</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carruselNoticias" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span><span class="visually-hidden">Siguiente</span>
+            </button>
+            </div>
+
+            <p class="text-center mt-2 mb-0">Noticia <span id="contador">1</span> de 3</p>
+        </section>
+
+        <!--COMPETICIONES-->
+        <section class="container my-5">
+            <h2 class="mb-3">Competiciones</h2>
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
+                <!--Card fútbol sala-->
+                <div class="col">
+                    <div class="card card-competicion h-100 shadow-sm text-center">
+                        <div class="card-body">
+                            <p class="display-4 mb-2">⚽</p>
+                            <h5 class="card-title">Fútbol sala</h5>
+                            <p class="card-text">Fútbol sala mixto. 4 equipos, partidos los lunes por la tarde.</p>
+                            <a routerLink="/clasificaciones" class="btn btn-outline-dark">Ver clasificación</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!--Card baloncesto-->
+                <div class="col">
+                    <div class="card card-competicion h-100 shadow-sm text-center">
+                        <div class="card-body">
+                            <p class="display-4 mb-2">🏀</p>
+                            <h5 class="card-title">Baloncesto</h5>
+                            <p class="card-text">Baloncesto 5x5. 4 equipos, partidos los martes por la tarde.</p>
+                            <a routerLink="/clasificaciones" class="btn btn-outline-dark">Ver clasificación</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!--Card tenis-->
+                <div class="col">
+                    <div class="card card-competicion h-100 shadow-sm text-center">
+                        <div class="card-body">
+                            <p class="display-4 mb-2">🎾</p>
+                            <h5 class="card-title">Tenis</h5>
+                            <p class="card-text">Tenis en pareja. 4 parejas, partidos los miércoles por la tarde.</p>
+                            <a routerLink="/clasificaciones" class="btn btn-outline-dark">Ver clasificación</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!--Card balonmano-->
+                <div class="col">
+                    <div class="card card-competicion h-100 shadow-sm text-center">
+                        <div class="card-body">
+                            <p class="display-4 mb-2">🤾🏼‍♀️</p>
+                            <h5 class="card-title">Balonmano</h5>
+                            <p class="card-text">Balonmano 7x7. 4 equipos, partidos los jueves por la tarde.</p>
+                            <a routerLink="/clasificaciones" class="btn btn-outline-dark">Ver clasificación</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--CALENDARIO-->
+        <section class="container my-5">
+            <h2 class="mb-3">Calendario de la semana</h2>
+            <div class="d-grid gap-2">
+
+                <button class="btn btn-dark text-start" data-bs-toggle="collapse" data-bs-target="#dia-lunes">Lunes</button>
+                <div class="collapse dia-calendario" id="dia-lunes">
+                    <div class="card card-body">Fútbol sala: Los Full Stack FC vs Ctrl + Alt + Gol - 18:00 - Pabellón</div>
+                </div>
+
+                <button class="btn btn-dark text-start" data-bs-toggle="collapse" data-bs-target="#dia-martes">Martes</button>
+                <div class="collapse dia-calendario" id="dia-martes">
+                    <div class="card card-body">Baloncesto: Los Bug Busters vs Pista y Código - 18:00 - Pabellón</div>
+                </div>
+
+                <button class="btn btn-dark text-start" data-bs-toggle="collapse" data-bs-target="#dia-miercoles">Miércoles</button>
+                <div class="collapse dia-calendario" id="dia-miercoles">
+                    <div class="card card-body">Tenis: Ctrl + Alt + Gol vs Los Bug Busters - 18:00 - Pistas exteriores</div>
+                </div>
+
+                <button class="btn btn-dark text-start" data-bs-toggle="collapse" data-bs-target="#dia-jueves">Jueves</button>
+                <div class="collapse dia-calendario" id="dia-jueves">
+                    <div class="card card-body">Balonmano: Pista y Código vs Los Full Stack FC - 18:00 - Pabellón</div>
+                </div>
+
+            </div>
+        </section>
+
+        <!--Inscripciones y seguimiento-->
+        <section class="bg-light py-5">
+            <div class="container">
+                <h2 class="mb-4">Inscripciones y seguimiento de la liga</h2>
+                <div class="row row-cols-1 row-cols-md-3 g-4">
+                    <div class="col">
+                        <h5>1. Forma tu equipo</h5>
+                        <p>Junta un grupo entre 5 y 6 personas y elige un capitán o capitana.</p>
+                    </div>
+
+                    <div class="col">
+                        <h5>2. Inscríbete</h5>
+                        <p>Rellena el formulario de inscripción antes del lunes. Las plazas son limitadas.</p>
+                        <button class="btn btn-warning" data-bs-toggle="modal" data-bs-target="#inscripcionModal">Inscríbete</button>
+                    </div>
+
+                    <div class="col">
+                        <h5>3. Sigue la liga</h5>
+                        <p>Consulta los resultados tras cada jornada y la clasificación actualizada</p>
+                        <a routerLink="/resultados" class="btn btn-outline-dark">Ver resultados</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        </main>
+        <!-- Modal noticia 1 -->
+        <div class="modal fade" id="noticia1" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Arranca la temporada</h5>
+                <!-- Este botón cierra la ventana -->
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+            </div>
+            <div class="modal-body">
+                <p class="text-muted small">13 de septiembre</p>
+                <p>La liga comienza con cuatro competiciones. Los partidos se juegan por las tardes y las clasificaciones se actualizan tras cada jornada.</p>
+            </div>
+            </div>
+        </div>
+        </div>
+
+        <!-- Modal noticia 2 -->
+        <div class="modal fade" id="noticia2" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Abierta la inscripción</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+            </div>
+            <div class="modal-body">
+                <p class="text-muted small">30 de agosto</p>
+                <p>Ya puedes inscribir a tu equipo. Hacen falta entre 5 y 6 jugadores y un capitán o capitana. El plazo termina el lunes.</p>
+            </div>
+            </div>
+        </div>
+        </div>
+
+        <!-- Modal noticia 3 -->
+        <div class="modal fade" id="noticia3" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Nuevo reglamento de juego limpio</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+            </div>
+            <div class="modal-body">
+                <p class="text-muted small">20 de agosto</p>
+                <p>El comité ha aprobado un reglamento que premia la deportividad y establece sanciones claras para las conductas antideportivas.</p>
+            </div>
+            </div>
+        </div>
+        </div>
+
+        <div class="modal fade" id="inscripcionModal" tabindex="-1" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content">
+                    <!--Formulario-->
+                    <form id="formInscripcion">
+                        <div class="modal-header">
+                            <h5 class="modal-title">Inscribe a tu equipo</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                        </div>
+
+                        <div class="modal-body">
+                            <div class="mb-3">
+                                <label for="insNombre" class="form-label">Nombre del capitán o capitana</label>
+                                <input type="text" class="form-control" id="insNombre" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="insEmail" class="form-label">Correo electrónico</label>
+                                <input type="email" class="form-control" id="insEmail" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="insEquipo" class="form-label">Nombre del equipo</label>
+                                <input type="text" class="form-control" id="insEquipo" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="insCompeticion" class="form-label">Competición</label>
+                                <select class="form-select" id="insCompeticion" required>
+                                    <option value="">Elige una competición...</option>
+                                    <option>Fútbol sala</option>
+                                    <option>Baloncesto</option>
+                                    <option>Tenis</option>
+                                    <option>Balonmano</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+                            <button type="submit" class="btn btn-warning">Enviar inscripción</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <div class="toast-container position-fixed bottom-0 end-0 p-3">
+            <div id="toastInscripcion" class="toast text-bg-success" role="alert" aria-live="assertive" aria-atomic="true">
+                <div class="d-flex">
+                    <div class="toast-body">¡Inscripción enviada correctamente!</div>
+                    <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Cerrar"></button>
+                </div>
+            </div>
+        </div>

@@ -1,1 +1,60 @@
-<p>contacto works!</p>
+<main class="container my-5">
+        <h1>Contacto</h1>
+        <div class="row g-5">
+            <!--Preguntas frecuentes-->
+            <div class="col-lg-6">
+                <h2 class="h4 mb-3">Preguntas frecuentas</h2>
+                <div class="accordion" id="faq">
+
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">¿Quién puede participar en la liga?</button>
+                        </h3>
+
+                        <!--Al abrir una pregunta, se cierra la anterior-->
+                        <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faq">
+                            <div class="accordion-body">Cualquier alumno o alumna del centro. Los equipos se forman por grupo oclase</div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">¿Cuándo se juegan los partidos?</button>
+                        </h3>
+                        <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faq">
+                            <div class="accordion-body"> Por las tardes, de lunes a jueves en el recinto escolar.</div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">¿Cómo me inscribo?</button>
+                        </h3>
+                        <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faq">
+                            <div class="accordion-body"> Desde el botón "Inscríbete" de la página de inicio, rellenando el formulario con los datos de tu equipo.</div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="col-lg-6">
+                <h2 class="h4 mb-3">Escríbenos</h2>
+                <form id="formContacto">
+                    <div class="mb-3">
+                        <label for="conNombre" class="form-label">Nombre</label>
+                        <input type="text" class="form-control" id="conNombre" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="conEmail" class="form-label">Correo electrónico</label>
+                        <input type="text" class="form-control" id="conEmail" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="conMensaje" class="form-label">Mensaje</label>
+                        <textarea class="form-control" id="conMensaje" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-warning">Enviar mensaje</button>
+                </form>
+            </div>
+        </div>
+    </main>

@@ -1,1 +1,944 @@
-<p>jugadores works!</p>
+<main class="container my-5">
+        <h1>Jugadores</h1>
+        <!--Buscador-->
+        <input type="search" id="buscador" class="form-control mb-3" placeholder="Buscar jugador por nombre, equipo o posición...">
+
+        <!--Filtro por competición-->
+        <ul class="nav nav-pills mb-4" role="tablist">
+            <li class="nav-item" role="presentation"><button class="nav-link active" data-bs-toggle="pill" data-bs-target="#ju-futbol" type="button" role="tab">Fútbol sala</button></li>
+            <li class="nav-item" role="presentation"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#ju-baloncesto" type="button" role="tab">Baloncesto</button></li>
+            <li class="nav-item" role="presentation"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#ju-tenis" type="button" role="tab">Tenis</button></li>
+            <li class="nav-item" role="presentation"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#ju-balonmano" type="button" role="tab">Balonmano</button></li>
+        </ul>
+
+        <div class="tab-content">
+
+            <!--Fútbol Sala-->
+            <div class="tab-pane fade show active" id="ju-futbol" role="tabpanel">
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
+
+                    <div class="col elemento">
+                        <div class="card card-competicion h-100 shadow-sm text-center">
+                            <div class="card-body">
+                                <h5 class="card-title">Alejandro Romero</h5>
+                                <p class="card-text">Los Full Stack FC - Pivot</p>
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalJugador"
+                                data-nombre="Alejandro Romero" data-equipo="Los Full Stack FC" data-posicion="Pivot" data-edad="20" data-altura="1,80m" data-status="Partidos: 3 - Goles: 6 - Tarjetas: 0"> Ver ficha</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col elemento">
+                        <div class="card card-competicion h-100 shadow-sm text-center">
+                            <div class="card-body">
+                                <h5 class="card-title">Lucía Fernández</h5>
+                                <p class="card-text">Los Full Stack FC · Ala</p>
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalJugador"
+                                        data-nombre="Lucía Fernández" data-equipo="Los Full Stack FC" data-posicion="Ala"
+                                        data-edad="17 años" data-altura="1,76m"
+                                        data-stats="Partidos: 3 - Goles: 2 - Asistencias: 2 - Tarjetas: 0">Ver ficha</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col elemento">
+                        <div class="card card-competicion h-100 shadow-sm text-center">
+                            <div class="card-body">
+                                <h5 class="card-title">Daniel González</h5>
+                                <p class="card-text">Los Full Stack FC · Portero</p>
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalJugador"
+                                        data-nombre="Daniel González" data-equipo="Los Full Stack FC" data-posicion="Portero"
+                                        data-edad="16 años" data-altura="1,71m"
+                                        data-stats="Partidos: 3 - Paradas: 22 - Goles encajados: 5 - Tarjetas: 0">Ver ficha</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col elemento">
+                        <div class="card card-competicion h-100 shadow-sm text-center">
+                            <div class="card-body">
+                                <h5 class="card-title">Marta Sánchez</h5>
+                                <p class="card-text">Los Full Stack FC · Cierre</p>
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalJugador"
+                                        data-nombre="Marta Sánchez" data-equipo="Los Full Stack FC" data-posicion="Cierre"
+                                        data-edad="17 años" data-altura="1,87m"
+                                        data-stats="Partidos: 3 - Goles: 4 - Asistencias: 0 - Tarjetas: 0">Ver ficha</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col elemento">
+                        <div class="card card-competicion h-100 shadow-sm text-center">
+                            <div class="card-body">
+                                <h5 class="card-title">Pablo Jiménez</h5>
+                                <p class="card-text">Los Full Stack FC · Ala</p>
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalJugador"
+                                        data-nombre="Pablo Jiménez" data-equipo="Los Full Stack FC" data-posicion="Ala"
+                                        data-edad="16 años" data-altura="1,86m"
+                                        data-stats="Partidos: 3 - Goles: 4 - Asistencias: 3 - Tarjetas: 0">Ver ficha</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col elemento">
+                        <div class="card card-competicion h-100 shadow-sm text-center">
+                            <div class="card-body">
+                                <h5 class="card-title">Alba Martín</h5>
+                                <p class="card-text">Ctrl + Alt + Gol · Cierre </p>
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalJugador"
+                                        data-nombre="Alba Martín" data-equipo="Ctrl + Alt + Gol" data-posicion="Cierre (capitán)"
+                                        data-edad="18 años" data-altura="1,84m"
+                                        data-stats="Partidos: 3 - Goles: 5 - Asistencias: 3 - Tarjetas: 0">Ver ficha</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col elemento">
+                        <div class="card card-competicion h-100 shadow-sm text-center">
+                            <div class="card-body">
+                                <h5 class="card-title">Javier Morales</h5>
+                                <p class="card-text">Ctrl + Alt + Gol · Ala</p>
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalJugador"
+                                        data-nombre="Javier Morales" data-equipo="Ctrl + Alt + Gol" data-posicion="Ala"
+                                        data-edad="18 años" data-altura="1,79m"
+                                        data-stats="Partidos: 3 - Goles: 5 - Asistencias: 4 - Tarjetas: 0">Ver ficha</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col elemento">
+                        <div class="card card-competicion h-100 shadow-sm text-center">
+                            <div class="card-body">
+                                <h5 class="card-title">Sergio Navarro</h5>
+                                <p class="card-text">Ctrl + Alt + Gol · Portero</p>
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalJugador"
+                                        data-nombre="Sergio Navarro" data-equipo="Ctrl + Alt + Gol" data-posicion="Portero"
+                                        data-edad="16 años" data-altura="1,79m"
+                                        data-stats="Partidos: 3 - Paradas: 19 - Goles encajados: 6 - Tarjetas: 1">Ver ficha</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col elemento">
+                        <div class="card card-competicion h-100 shadow-sm text-center">
+                            <div class="card-body">
+                                <h5 class="card-title">Claudia Ruiz</h5>
+                                <p class="card-text">Ctrl + Alt + Gol · Cierre</p>
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalJugador"
+                                        data-nombre="Claudia Ruiz" data-equipo="Ctrl + Alt + Gol" data-posicion="Cierre"
+                                        data-edad="18 años" data-altura="1,80m"
+                                        data-stats="Partidos: 3 - Goles: 3 - Asistencias: 1 - Tarjetas: 0">Ver ficha</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col elemento">
+                        <div class="card card-competicion h-100 shadow-sm text-center">
+                            <div class="card-body">
+                                <h5 class="card-title">Mario Castillo</h5>
+                                <p class="card-text">Ctrl + Alt + Gol · Ala</p>
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalJugador"
+                                        data-nombre="Mario Castillo" data-equipo="Ctrl + Alt + Gol" data-posicion="Ala"
+                                        data-edad="18 años" data-altura="1,86m"
+                                        data-stats="Partidos: 3 - Goles: 4 - Asistencias: 3 - Tarjetas: 0">Ver ficha</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col elemento">
+                        <div class="card card-competicion h-100 shadow-sm text-center">
+                            <div class="card-body">
+                                <h5 class="card-title">Hugo Pérez</h5>
+                                <p class="card-text">Los Bug Busters · Cierre </p>
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalJugador"
+                                        data-nombre="Hugo Pérez" data-equipo="Los Bug Busters" data-posicion="Cierre (capitán)"
+                                        data-edad="17 años" data-altura="1,78m"
+                                        data-stats="Partidos: 3 - Goles: 4 - Asistencias: 1 - Tarjetas: 2">Ver ficha</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col elemento">
+                        <div class="card card-competicion h-100 shadow-sm text-center">
+                            <div class="card-body">
+                                <h5 class="card-title">Paula Medina</h5>
+                                <p class="card-text">Los Bug Busters · Ala</p>
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalJugador"
+                                        data-nombre="Paula Medina" data-equipo="Los Bug Busters" data-posicion="Ala"
+                                        data-edad="18 años" data-altura="1,69m"
+                                        data-stats="Partidos: 3 - Goles: 4 - Asistencias: 1 - Tarjetas: 0">Ver ficha</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col elemento">
+                        <div class="card card-competicion h-100 shadow-sm text-center">
+                            <div class="card-body">
+                                <h5 class="card-title">Adrián López</h5>
+                                <p class="card-text">Los Bug Busters · Portero</p>
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalJugador"
+                                        data-nombre="Adrián López" data-equipo="Los Bug Busters" data-posicion="Portero"
+                                        data-edad="16 años" data-altura="1,84m"
+                                        data-stats="Partidos: 3 - Paradas: 16 - Goles encajados: 6 - Tarjetas: 0">Ver ficha</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col elemento">
+                        <div class="card card-competicion h-100 shadow-sm text-center">
+                            <div class="card-body">
+                                <h5 class="card-title">Natalia Reyes</h5>
+                                <p class="card-text">Los Bug Busters · Cierre</p>
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalJugador"
+                                        data-nombre="Natalia Reyes" data-equipo="Los Bug Busters" data-posicion="Cierre"
+                                        data-edad="16 años" data-altura="1,76m"
+                                        data-stats="Partidos: 3 - Goles: 5 - Asistencias: 3 - Tarjetas: 1">Ver ficha</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col elemento">
+                        <div class="card card-competicion h-100 shadow-sm text-center">
+                            <div class="card-body">
+                                <h5 class="card-title">Carlos Vega</h5>
+                                <p class="card-text">Los Bug Busters · Ala</p>
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalJugador"
+                                        data-nombre="Carlos Vega" data-equipo="Los Bug Busters" data-posicion="Ala"
+                                        data-edad="17 años" data-altura="1,69m"
+                                        data-stats="Partidos: 3 - Goles: 2 - Asistencias: 4 - Tarjetas: 2">Ver ficha</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col elemento">
+                        <div class="card card-competicion h-100 shadow-sm text-center">
+                            <div class="card-body">
+                                <h5 class="card-title">Irene Campos</h5>
+                                <p class="card-text">Pista y Código · Cierre </p>
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalJugador"
+                                        data-nombre="Irene Campos" data-equipo="Pista y Código" data-posicion="Cierre (capitán)"
+                                        data-edad="17 años" data-altura="1,68m"
+                                        data-stats="Partidos: 3 - Goles: 1 - Asistencias: 2 - Tarjetas: 1">Ver ficha</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col elemento">
+                        <div class="card card-competicion h-100 shadow-sm text-center">
+                            <div class="card-body">
+                                <h5 class="card-title">Diego Serrano</h5>
+                                <p class="card-text">Pista y Código · Ala</p>
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalJugador"
+                                        data-nombre="Diego Serrano" data-equipo="Pista y Código" data-posicion="Ala"
+                                        data-edad="18 años" data-altura="1,86m"
+                                        data-stats="Partidos: 3 - Goles: 2 - Asistencias: 0 - Tarjetas: 2">Ver ficha</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col elemento">
+                        <div class="card card-competicion h-100 shadow-sm text-center">
+                            <div class="card-body">
+                                <h5 class="card-title">Álvaro Ortega</h5>
+                                <p class="card-text">Pista y Código · Portero</p>
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalJugador"
+                                        data-nombre="Álvaro Ortega" data-equipo="Pista y Código" data-posicion="Portero"
+                                        data-edad="16 años" data-altura="1,81m"
+                                        data-stats="Partidos: 3 - Paradas: 16 - Goles encajados: 5 - Tarjetas: 0">Ver ficha</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col elemento">
+                        <div class="card card-competicion h-100 shadow-sm text-center">
+                            <div class="card-body">
+                                <h5 class="card-title">Valeria Castro</h5>
+                                <p class="card-text">Pista y Código · Cierre</p>
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalJugador"
+                                        data-nombre="Valeria Castro" data-equipo="Pista y Código" data-posicion="Cierre"
+                                        data-edad="16 años" data-altura="1,87m"
+                                        data-stats="Partidos: 3 - Goles: 1 - Asistencias: 0 - Tarjetas: 2">Ver ficha</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col elemento">
+                        <div class="card card-competicion h-100 shadow-sm text-center">
+                            <div class="card-body">
+                                <h5 class="card-title">Marcos León</h5>
+                                <p class="card-text">Pista y Código · Ala</p>
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalJugador"
+                                        data-nombre="Marcos León" data-equipo="Pista y Código" data-posicion="Ala"
+                                        data-edad="17 años" data-altura="1,83m"
+                                        data-stats="Partidos: 3 - Goles: 1 - Asistencias: 0 - Tarjetas: 0">Ver ficha</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!--Baloncesto-->
+            <div class="tab-pane fade" id="ju-baloncesto" role="tabpanel">
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
+
+                    <div class="col elemento">
+                        <div class="card card-competicion h-100 shadow-sm text-center">
+                            <div class="card-body">
+                                <h5 class="card-title">Daniel Herrera</h5>
+                                <p class="card-text">Los Full Stack FC · Pivot </p>
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalJugador"
+                                        data-nombre="Daniel Herrera" data-equipo="Los Full Stack FC" data-posicion="Pivot (capitán)"
+                                        data-edad="16 años" data-altura="1,76m"
+                                        data-stats="Partidos: 3 - Puntos: 14 - Rebotes: 8 - Asistencias: 3">Ver ficha</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col elemento">
+                        <div class="card card-competicion h-100 shadow-sm text-center">
+                            <div class="card-body">
+                                <h5 class="card-title">Carla Sánchez</h5>
+                                <p class="card-text">Los Full Stack FC · Alero</p>
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalJugador"
+                                        data-nombre="Carla Sánchez" data-equipo="Los Full Stack FC" data-posicion="Alero"
+                                        data-edad="18 años" data-altura="1,88m"
+                                        data-stats="Partidos: 3 - Puntos: 27 - Rebotes: 5 - Asistencias: 6">Ver ficha</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col elemento">
+                        <div class="card card-competicion h-100 shadow-sm text-center">
+                            <div class="card-body">
+                                <h5 class="card-title">Miguel Torres</h5>
+                                <p class="card-text">Los Full Stack FC · Escolta</p>
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalJugador"
+                                        data-nombre="Miguel Torres" data-equipo="Los Full Stack FC" data-posicion="Escolta"
+                                        data-edad="16 años" data-altura="1,76m"
+                                        data-stats="Partidos: 3 - Puntos: 20 - Rebotes: 19 - Asistencias: 5">Ver ficha</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col elemento">
+                        <div class="card card-competicion h-100 shadow-sm text-center">
+                            <div class="card-body">
+                                <h5 class="card-title">Laura Romero</h5>
+                                <p class="card-text">Los Full Stack FC · Base</p>
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalJugador"
+                                        data-nombre="Laura Romero" data-equipo="Los Full Stack FC" data-posicion="Base"
+                                        data-edad="18 años" data-altura="1,98m"
+                                        data-stats="Partidos: 3 - Puntos: 30 - Rebotes: 4 - Asistencias: 5">Ver ficha</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col elemento">
+                        <div class="card card-competicion h-100 shadow-sm text-center">
+                            <div class="card-body">
+                                <h5 class="card-title">Iván Delgado</h5>
+                                <p class="card-text">Los Full Stack FC · Ala</p>
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalJugador"
+                                        data-nombre="Iván Delgado" data-equipo="Los Full Stack FC" data-posicion="Ala"
+                                        data-edad="17 años" data-altura="1,77m"
+                                        data-stats="Partidos: 3 - Puntos: 20 - Rebotes: 8 - Asistencias: 11">Ver ficha</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col elemento">
+                        <div class="card card-competicion h-100 shadow-sm text-center">
+                            <div class="card-body">
+                                <h5 class="card-title">Nicolás Flores</h5>
+                                <p class="card-text">Ctrl + Alt + Gol · Pivot </p>
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalJugador"
+                                        data-nombre="Nicolás Flores" data-equipo="Ctrl + Alt + Gol" data-posicion="Pivot (capitán)"
+                                        data-edad="16 años" data-altura="1,95m"
+                                        data-stats="Partidos: 3 - Puntos: 19 - Rebotes: 7 - Asistencias: 2">Ver ficha</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col elemento">
+                        <div class="card card-competicion h-100 shadow-sm text-center">
+                            <div class="card-body">
+                                <h5 class="card-title">Sara Jiménez</h5>
+                                <p class="card-text">Ctrl + Alt + Gol · Alero</p>
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalJugador"
+                                        data-nombre="Sara Jiménez" data-equipo="Ctrl + Alt + Gol" data-posicion="Alero"
+                                        data-edad="18 años" data-altura="1,86m"
+                                        data-stats="Partidos: 3 - Puntos: 45 - Rebotes: 21 - Asistencias: 6">Ver ficha</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col elemento">
+                        <div class="card card-competicion h-100 shadow-sm text-center">
+                            <div class="card-body">
+                                <h5 class="card-title">Gabriel Moreno</h5>
+                                <p class="card-text">Ctrl + Alt + Gol · Escolta</p>
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalJugador"
+                                        data-nombre="Gabriel Moreno" data-equipo="Ctrl + Alt + Gol" data-posicion="Escolta"
+                                        data-edad="18 años" data-altura="1,73m"
+                                        data-stats="Partidos: 3 - Puntos: 22 - Rebotes: 6 - Asistencias: 7">Ver ficha</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col elemento">
+                        <div class="card card-competicion h-100 shadow-sm text-center">
+                            <div class="card-body">
+                                <h5 class="card-title">Noelia Martín</h5>
+                                <p class="card-text">Ctrl + Alt + Gol · Base</p>
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalJugador"
+                                        data-nombre="Noelia Martín" data-equipo="Ctrl + Alt + Gol" data-posicion="Base"
+                                        data-edad="18 años" data-altura="1,80m"
+                                        data-stats="Partidos: 3 - Puntos: 18 - Rebotes: 18 - Asistencias: 1">Ver ficha</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col elemento">
+                        <div class="card card-competicion h-100 shadow-sm text-center">
+                            <div class="card-body">
+                                <h5 class="card-title">Rubén Castillo</h5>
+                                <p class="card-text">Ctrl + Alt + Gol · Ala</p>
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalJugador"
+                                        data-nombre="Rubén Castillo" data-equipo="Ctrl + Alt + Gol" data-posicion="Ala"
+                                        data-edad="17 años" data-altura="1,84m"
+                                        data-stats="Partidos: 3 - Puntos: 29 - Rebotes: 22 - Asistencias: 8">Ver ficha</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col elemento">
+                        <div class="card card-competicion h-100 shadow-sm text-center">
+                            <div class="card-body">
+                                <h5 class="card-title">Manuel Reyes</h5>
+                                <p class="card-text">Los Bug Busters · Pivot </p>
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalJugador"
+                                        data-nombre="Manuel Reyes" data-equipo="Los Bug Busters" data-posicion="Pivot (capitán)"
+                                        data-edad="16 años" data-altura="1,86m"
+                                        data-stats="Partidos: 3 - Puntos: 22 - Rebotes: 7 - Asistencias: 3">Ver ficha</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col elemento">
+                        <div class="card card-competicion h-100 shadow-sm text-center">
+                            <div class="card-body">
+                                <h5 class="card-title">Ainhoa Vidal</h5>
+                                <p class="card-text">Los Bug Busters · Alero</p>
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalJugador"
+                                        data-nombre="Ainhoa Vidal" data-equipo="Los Bug Busters" data-posicion="Alero"
+                                        data-edad="17 años" data-altura="1,93m"
+                                        data-stats="Partidos: 3 - Puntos: 25 - Rebotes: 18 - Asistencias: 12">Ver ficha</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col elemento">
+                        <div class="card card-competicion h-100 shadow-sm text-center">
+                            <div class="card-body">
+                                <h5 class="card-title">Eric Navarro</h5>
+                                <p class="card-text">Los Bug Busters · Escolta</p>
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalJugador"
+                                        data-nombre="Eric Navarro" data-equipo="Los Bug Busters" data-posicion="Escolta"
+                                        data-edad="18 años" data-altura="1,88m"
+                                        data-stats="Partidos: 3 - Puntos: 16 - Rebotes: 17 - Asistencias: 9">Ver ficha</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col elemento">
+                        <div class="card card-competicion h-100 shadow-sm text-center">
+                            <div class="card-body">
+                                <h5 class="card-title">Julia Medina</h5>
+                                <p class="card-text">Los Bug Busters · Base</p>
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalJugador"
+                                        data-nombre="Julia Medina" data-equipo="Los Bug Busters" data-posicion="Base"
+                                        data-edad="16 años" data-altura="1,87m"
+                                        data-stats="Partidos: 3 - Puntos: 29 - Rebotes: 17 - Asistencias: 6">Ver ficha</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col elemento">
+                        <div class="card card-competicion h-100 shadow-sm text-center">
+                            <div class="card-body">
+                                <h5 class="card-title">Samuel Ortiz</h5>
+                                <p class="card-text">Los Bug Busters · Ala</p>
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalJugador"
+                                        data-nombre="Samuel Ortiz" data-equipo="Los Bug Busters" data-posicion="Ala"
+                                        data-edad="16 años" data-altura="1,79m"
+                                        data-stats="Partidos: 3 - Puntos: 20 - Rebotes: 20 - Asistencias: 3">Ver ficha</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col elemento">
+                        <div class="card card-competicion h-100 shadow-sm text-center">
+                            <div class="card-body">
+                                <h5 class="card-title">David Molina</h5>
+                                <p class="card-text">Pista y Código · Pivot </p>
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalJugador"
+                                        data-nombre="David Molina" data-equipo="Pista y Código" data-posicion="Pivot (capitán)"
+                                        data-edad="18 años" data-altura="1,89m"
+                                        data-stats="Partidos: 3 - Puntos: 43 - Rebotes: 20 - Asistencias: 2">Ver ficha</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col elemento">
+                        <div class="card card-competicion h-100 shadow-sm text-center">
+                            <div class="card-body">
+                                <h5 class="card-title">Candela León</h5>
+                                <p class="card-text">Pista y Código · Alero</p>
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalJugador"
+                                        data-nombre="Candela León" data-equipo="Pista y Código" data-posicion="Alero"
+                                        data-edad="16 años" data-altura="1,75m"
+                                        data-stats="Partidos: 3 - Puntos: 17 - Rebotes: 5 - Asistencias: 8">Ver ficha</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col elemento">
+                        <div class="card card-competicion h-100 shadow-sm text-center">
+                            <div class="card-body">
+                                <h5 class="card-title">Alejandro Vega</h5>
+                                <p class="card-text">Pista y Código · Escolta</p>
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalJugador"
+                                        data-nombre="Alejandro Vega" data-equipo="Pista y Código" data-posicion="Escolta"
+                                        data-edad="16 años" data-altura="1,84m"
+                                        data-stats="Partidos: 3 - Puntos: 13 - Rebotes: 12 - Asistencias: 2">Ver ficha</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col elemento">
+                        <div class="card card-competicion h-100 shadow-sm text-center">
+                            <div class="card-body">
+                                <h5 class="card-title">Nerea Fernández</h5>
+                                <p class="card-text">Pista y Código · Base</p>
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalJugador"
+                                        data-nombre="Nerea Fernández" data-equipo="Pista y Código" data-posicion="Base"
+                                        data-edad="16 años" data-altura="1,84m"
+                                        data-stats="Partidos: 3 - Puntos: 18 - Rebotes: 10 - Asistencias: 3">Ver ficha</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col elemento">
+                        <div class="card card-competicion h-100 shadow-sm text-center">
+                            <div class="card-body">
+                                <h5 class="card-title">Bruno Castro</h5>
+                                <p class="card-text">Pista y Código · Ala</p>
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalJugador"
+                                        data-nombre="Bruno Castro" data-equipo="Pista y Código" data-posicion="Ala"
+                                        data-edad="18 años" data-altura="1,80m"
+                                        data-stats="Partidos: 3 - Puntos: 45 - Rebotes: 16 - Asistencias: 4">Ver ficha</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!--Tenis--->
+            <div class="tab-pane fade" id="ju-tenis" role="tabpanel">
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
+
+                    <div class="col elemento">
+                        <div class="card card-competicion h-100 shadow-sm text-center">
+                            <div class="card-body">
+                                <h5 class="card-title">Adrián Romero</h5>
+                                <p class="card-text">Los Full Stack FC · Drive </p>
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalJugador"
+                                        data-nombre="Adrián Romero" data-equipo="Los Full Stack FC" data-posicion="Drive (capitán)"
+                                        data-edad="17 años" data-altura="1,75m"
+                                        data-stats="Partidos: 3 - Victorias: 0 - Derrotas: 3 - Sets ganados: 0">Ver ficha</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col elemento">
+                        <div class="card card-competicion h-100 shadow-sm text-center">
+                            <div class="card-body">
+                                <h5 class="card-title">Martina López</h5>
+                                <p class="card-text">Los Full Stack FC · Revés</p>
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalJugador"
+                                        data-nombre="Martina López" data-equipo="Los Full Stack FC" data-posicion="Revés"
+                                        data-edad="16 años" data-altura="1,81m"
+                                        data-stats="Partidos: 3 - Victorias: 0 - Derrotas: 3 - Sets ganados: 0">Ver ficha</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col elemento">
+                        <div class="card card-competicion h-100 shadow-sm text-center">
+                            <div class="card-body">
+                                <h5 class="card-title">Pablo Herrera</h5>
+                                <p class="card-text">Ctrl + Alt + Gol · Drive </p>
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalJugador"
+                                        data-nombre="Pablo Herrera" data-equipo="Ctrl + Alt + Gol" data-posicion="Drive (capitán)"
+                                        data-edad="17 años" data-altura="1,83m"
+                                        data-stats="Partidos: 3 - Victorias: 3 - Derrotas: 0 - Sets ganados: 7">Ver ficha</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col elemento">
+                        <div class="card card-competicion h-100 shadow-sm text-center">
+                            <div class="card-body">
+                                <h5 class="card-title">Daniela Ruiz</h5>
+                                <p class="card-text">Ctrl + Alt + Gol · Revés</p>
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalJugador"
+                                        data-nombre="Daniela Ruiz" data-equipo="Ctrl + Alt + Gol" data-posicion="Revés"
+                                        data-edad="18 años" data-altura="1,83m"
+                                        data-stats="Partidos: 3 - Victorias: 0 - Derrotas: 3 - Sets ganados: 0">Ver ficha</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col elemento">
+                        <div class="card card-competicion h-100 shadow-sm text-center">
+                            <div class="card-body">
+                                <h5 class="card-title">Álvaro Sánchez</h5>
+                                <p class="card-text">Los Bug Busters · Drive </p>
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalJugador"
+                                        data-nombre="Álvaro Sánchez" data-equipo="Los Bug Busters" data-posicion="Drive (capitán)"
+                                        data-edad="16 años" data-altura="1,65m"
+                                        data-stats="Partidos: 3 - Victorias: 1 - Derrotas: 2 - Sets ganados: 3">Ver ficha</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col elemento">
+                        <div class="card card-competicion h-100 shadow-sm text-center">
+                            <div class="card-body">
+                                <h5 class="card-title">Vega Morales</h5>
+                                <p class="card-text">Los Bug Busters · Revés</p>
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalJugador"
+                                        data-nombre="Vega Morales" data-equipo="Los Bug Busters" data-posicion="Revés"
+                                        data-edad="16 años" data-altura="1,82m"
+                                        data-stats="Partidos: 3 - Victorias: 0 - Derrotas: 3 - Sets ganados: 0">Ver ficha</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col elemento">
+                        <div class="card card-competicion h-100 shadow-sm text-center">
+                            <div class="card-body">
+                                <h5 class="card-title">Gonzalo Martín</h5>
+                                <p class="card-text">Pista y Código · Drive </p>
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalJugador"
+                                        data-nombre="Gonzalo Martín" data-equipo="Pista y Código" data-posicion="Drive (capitán)"
+                                        data-edad="16 años" data-altura="1,70m"
+                                        data-stats="Partidos: 3 - Victorias: 1 - Derrotas: 2 - Sets ganados: 3">Ver ficha</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col elemento">
+                        <div class="card card-competicion h-100 shadow-sm text-center">
+                            <div class="card-body">
+                                <h5 class="card-title">Elsa Navarro</h5>
+                                <p class="card-text">Pista y Código · Revés</p>
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalJugador"
+                                        data-nombre="Elsa Navarro" data-equipo="Pista y Código" data-posicion="Revés"
+                                        data-edad="17 años" data-altura="1,67m"
+                                        data-stats="Partidos: 3 - Victorias: 0 - Derrotas: 3 - Sets ganados: 0">Ver ficha</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!--Balonmano-->
+            <div class="tab-pane fade" id="ju-balonmano" role="tabpanel">
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
+
+                    <div class="col elemento">
+                        <div class="card card-competicion h-100 shadow-sm text-center">
+                            <div class="card-body">
+                                <h5 class="card-title">Sergio Romero</h5>
+                                <p class="card-text">Los Full Stack FC · Pivote </p>
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalJugador"
+                                        data-nombre="Sergio Romero" data-equipo="Los Full Stack FC" data-posicion="Pivote (capitán)"
+                                        data-edad="17 años" data-altura="1,86m"
+                                        data-stats="Partidos: 3 - Goles: 11 - Asistencias: 3 - Exclusiones: 0">Ver ficha</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col elemento">
+                        <div class="card card-competicion h-100 shadow-sm text-center">
+                            <div class="card-body">
+                                <h5 class="card-title">Valeria Fernández</h5>
+                                <p class="card-text">Los Full Stack FC · Extremo</p>
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalJugador"
+                                        data-nombre="Valeria Fernández" data-equipo="Los Full Stack FC" data-posicion="Extremo"
+                                        data-edad="16 años" data-altura="1,73m"
+                                        data-stats="Partidos: 3 - Goles: 2 - Asistencias: 2 - Exclusiones: 1">Ver ficha</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col elemento">
+                        <div class="card card-competicion h-100 shadow-sm text-center">
+                            <div class="card-body">
+                                <h5 class="card-title">Carlos Jiménez</h5>
+                                <p class="card-text">Los Full Stack FC · Portero</p>
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalJugador"
+                                        data-nombre="Carlos Jiménez" data-equipo="Los Full Stack FC" data-posicion="Portero"
+                                        data-edad="18 años" data-altura="1,85m"
+                                        data-stats="Partidos: 3 - Paradas: 26 - Goles encajados: 21 - Exclusiones: 0">Ver ficha</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col elemento">
+                        <div class="card card-competicion h-100 shadow-sm text-center">
+                            <div class="card-body">
+                                <h5 class="card-title">Carmen Navarro</h5>
+                                <p class="card-text">Los Full Stack FC · Central</p>
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalJugador"
+                                        data-nombre="Carmen Navarro" data-equipo="Los Full Stack FC" data-posicion="Central"
+                                        data-edad="17 años" data-altura="1,88m"
+                                        data-stats="Partidos: 3 - Goles: 7 - Asistencias: 5 - Exclusiones: 0">Ver ficha</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col elemento">
+                        <div class="card card-competicion h-100 shadow-sm text-center">
+                            <div class="card-body">
+                                <h5 class="card-title">Diego Martín</h5>
+                                <p class="card-text">Los Full Stack FC · Lateral</p>
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalJugador"
+                                        data-nombre="Diego Martín" data-equipo="Los Full Stack FC" data-posicion="Lateral"
+                                        data-edad="18 años" data-altura="1,75m"
+                                        data-stats="Partidos: 3 - Goles: 14 - Asistencias: 0 - Exclusiones: 2">Ver ficha</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col elemento">
+                        <div class="card card-competicion h-100 shadow-sm text-center">
+                            <div class="card-body">
+                                <h5 class="card-title">Marcos Herrera</h5>
+                                <p class="card-text">Ctrl + Alt + Gol · Pivote </p>
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalJugador"
+                                        data-nombre="Marcos Herrera" data-equipo="Ctrl + Alt + Gol" data-posicion="Pivote (capitán)"
+                                        data-edad="16 años" data-altura="1,81m"
+                                        data-stats="Partidos: 3 - Goles: 2 - Asistencias: 2 - Exclusiones: 0">Ver ficha</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col elemento">
+                        <div class="card card-competicion h-100 shadow-sm text-center">
+                            <div class="card-body">
+                                <h5 class="card-title">Paula Ortega</h5>
+                                <p class="card-text">Ctrl + Alt + Gol · Extremo</p>
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalJugador"
+                                        data-nombre="Paula Ortega" data-equipo="Ctrl + Alt + Gol" data-posicion="Extremo"
+                                        data-edad="16 años" data-altura="1,72m"
+                                        data-stats="Partidos: 3 - Goles: 3 - Asistencias: 1 - Exclusiones: 1">Ver ficha</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col elemento">
+                        <div class="card card-competicion h-100 shadow-sm text-center">
+                            <div class="card-body">
+                                <h5 class="card-title">Héctor Molina</h5>
+                                <p class="card-text">Ctrl + Alt + Gol · Portero</p>
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalJugador"
+                                        data-nombre="Héctor Molina" data-equipo="Ctrl + Alt + Gol" data-posicion="Portero"
+                                        data-edad="18 años" data-altura="1,92m"
+                                        data-stats="Partidos: 3 - Paradas: 35 - Goles encajados: 20 - Exclusiones: 1">Ver ficha</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col elemento">
+                        <div class="card card-competicion h-100 shadow-sm text-center">
+                            <div class="card-body">
+                                <h5 class="card-title">Natalia Sánchez</h5>
+                                <p class="card-text">Ctrl + Alt + Gol · Central</p>
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalJugador"
+                                        data-nombre="Natalia Sánchez" data-equipo="Ctrl + Alt + Gol" data-posicion="Central"
+                                        data-edad="18 años" data-altura="1,71m"
+                                        data-stats="Partidos: 3 - Goles: 10 - Asistencias: 0 - Exclusiones: 1">Ver ficha</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col elemento">
+                        <div class="card card-competicion h-100 shadow-sm text-center">
+                            <div class="card-body">
+                                <h5 class="card-title">Victor Reyes</h5>
+                                <p class="card-text">Ctrl + Alt + Gol · Lateral</p>
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalJugador"
+                                        data-nombre="Victor Reyes" data-equipo="Ctrl + Alt + Gol" data-posicion="Lateral"
+                                        data-edad="18 años" data-altura="1,72m"
+                                        data-stats="Partidos: 3 - Goles: 15 - Asistencias: 5 - Exclusiones: 1">Ver ficha</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col elemento">
+                        <div class="card card-competicion h-100 shadow-sm text-center">
+                            <div class="card-body">
+                                <h5 class="card-title">Raúl Medina</h5>
+                                <p class="card-text">Los Bug Busters · Pivote </p>
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalJugador"
+                                        data-nombre="Raúl Medina" data-equipo="Los Bug Busters" data-posicion="Pivote (capitán)"
+                                        data-edad="18 años" data-altura="1,83m"
+                                        data-stats="Partidos: 3 - Goles: 8 - Asistencias: 4 - Exclusiones: 2">Ver ficha</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col elemento">
+                        <div class="card card-competicion h-100 shadow-sm text-center">
+                            <div class="card-body">
+                                <h5 class="card-title">Irene Díaz</h5>
+                                <p class="card-text">Los Bug Busters · Extremo</p>
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalJugador"
+                                        data-nombre="Irene Díaz" data-equipo="Los Bug Busters" data-posicion="Extremo"
+                                        data-edad="18 años" data-altura="1,82m"
+                                        data-stats="Partidos: 3 - Goles: 5 - Asistencias: 3 - Exclusiones: 1">Ver ficha</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col elemento">
+                        <div class="card card-competicion h-100 shadow-sm text-center">
+                            <div class="card-body">
+                                <h5 class="card-title">Fernando Ruiz</h5>
+                                <p class="card-text">Los Bug Busters · Portero</p>
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalJugador"
+                                        data-nombre="Fernando Ruiz" data-equipo="Los Bug Busters" data-posicion="Portero"
+                                        data-edad="18 años" data-altura="1,72m"
+                                        data-stats="Partidos: 3 - Paradas: 35 - Goles encajados: 28 - Exclusiones: 1">Ver ficha</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col elemento">
+                        <div class="card card-competicion h-100 shadow-sm text-center">
+                            <div class="card-body">
+                                <h5 class="card-title">Claudia Campos</h5>
+                                <p class="card-text">Los Bug Busters · Central</p>
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalJugador"
+                                        data-nombre="Claudia Campos" data-equipo="Los Bug Busters" data-posicion="Central"
+                                        data-edad="18 años" data-altura="1,81m"
+                                        data-stats="Partidos: 3 - Goles: 12 - Asistencias: 6 - Exclusiones: 2">Ver ficha</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col elemento">
+                        <div class="card card-competicion h-100 shadow-sm text-center">
+                            <div class="card-body">
+                                <h5 class="card-title">Óscar Vega</h5>
+                                <p class="card-text">Los Bug Busters · Lateral</p>
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalJugador"
+                                        data-nombre="Óscar Vega" data-equipo="Los Bug Busters" data-posicion="Lateral"
+                                        data-edad="16 años" data-altura="1,71m"
+                                        data-stats="Partidos: 3 - Goles: 8 - Asistencias: 4 - Exclusiones: 0">Ver ficha</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col elemento">
+                        <div class="card card-competicion h-100 shadow-sm text-center">
+                            <div class="card-body">
+                                <h5 class="card-title">Antonio Moreno</h5>
+                                <p class="card-text">Pista y Código · Pivote </p>
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalJugador"
+                                        data-nombre="Antonio Moreno" data-equipo="Pista y Código" data-posicion="Pivote (capitán)"
+                                        data-edad="17 años" data-altura="1,80m"
+                                        data-stats="Partidos: 3 - Goles: 15 - Asistencias: 1 - Exclusiones: 0">Ver ficha</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col elemento">
+                        <div class="card card-competicion h-100 shadow-sm text-center">
+                            <div class="card-body">
+                                <h5 class="card-title">Andrea Pérez</h5>
+                                <p class="card-text">Pista y Código · Extremo</p>
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalJugador"
+                                        data-nombre="Andrea Pérez" data-equipo="Pista y Código" data-posicion="Extremo"
+                                        data-edad="16 años" data-altura="1,67m"
+                                        data-stats="Partidos: 3 - Goles: 4 - Asistencias: 0 - Exclusiones: 2">Ver ficha</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col elemento">
+                        <div class="card card-competicion h-100 shadow-sm text-center">
+                            <div class="card-body">
+                                <h5 class="card-title">Ismael Torres</h5>
+                                <p class="card-text">Pista y Código · Portero</p>
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalJugador"
+                                        data-nombre="Ismael Torres" data-equipo="Pista y Código" data-posicion="Portero"
+                                        data-edad="18 años" data-altura="1,88m"
+                                        data-stats="Partidos: 3 - Paradas: 23 - Goles encajados: 19 - Exclusiones: 1">Ver ficha</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col elemento">
+                        <div class="card card-competicion h-100 shadow-sm text-center">
+                            <div class="card-body">
+                                <h5 class="card-title">Marta Flores</h5>
+                                <p class="card-text">Pista y Código · Central</p>
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalJugador"
+                                        data-nombre="Marta Flores" data-equipo="Pista y Código" data-posicion="Central"
+                                        data-edad="16 años" data-altura="1,81m"
+                                        data-stats="Partidos: 3 - Goles: 12 - Asistencias: 2 - Exclusiones: 0">Ver ficha</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col elemento">
+                        <div class="card card-competicion h-100 shadow-sm text-center">
+                            <div class="card-body">
+                                <h5 class="card-title">Cristian Ortiz</h5>
+                                <p class="card-text">Pista y Código · Lateral</p>
+                                <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalJugador"
+                                        data-nombre="Cristian Ortiz" data-equipo="Pista y Código" data-posicion="Lateral"
+                                        data-edad="18 años" data-altura="1,81m"
+                                        data-stats="Partidos: 3 - Goles: 2 - Asistencias: 2 - Exclusiones: 2">Ver ficha</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="modal fade" id="modalJugador" tabindex="-1" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="jugNombre"></h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body">
+                    <h6>Información personal</h6>
+                    <p class="mb-1"><strong>Equipo:</strong> <span id="jugEquipo"></span></p>
+                    <p class="mb-1"><strong>Posición:</strong> <span id="jugPosicion"></span></p>
+                    <p class="mb-1"><strong>Edad:</strong> <span id="jugEdad"></span></p>
+                    <p class="mb-3"><strong>Altura:</strong> <span id="jugAltura"></span></p>
+                    <h6>Estadísticas</h6>
+                    <p id="jugStats"></p>
+                    <!--Zona reservada para gráficos y estadísticas-->
+                    <div id="zona-analitica" class="border rounded p-3 small text-muted">Próximamente: análisis estadístico del jugador.</div>
+                </div>
+                </div>
+            </div>
+            </div>
+    </main>

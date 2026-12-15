@@ -1,1 +1,71 @@
-<p>arbitros works!</p>
+<main class="container my-5">
+        <h1>Árbitros</h1>
+        <input type="search" id="buscador" class="form-control mb-4" placeholder="Buscar árbitro por nombre o deporte...">
+
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
+
+            <div class="col elemento">
+                <div class="card card-competicion h-100 shadow-sm text-center">
+                    <div class="card-body">
+                        <h5 class="card-title">Alejandro Martínez</h5>
+                        <p class="card-text">Fútbol sala - 1800</p>
+                        <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalArbitro"
+                        data-nombre="Alejandro Martínez" data-deporte="Fútbol sala" data-nivel="Internacional"
+                        data-experiencia="31 años" data-partidos="1800" data-formacion="Curso de árbitro territorial">Ver ficha</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col elemento">
+                <div class="card card-competicion h-100 shadow-sm text-center">
+                    <div class="card-body">
+                        <h5 class="card-title">Daniel Hierrezuelo</h5>
+                        <p class="card-text">Baloncesto - 952</p>
+                        <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalArbitro"
+                        data-nombre="Daniel Hierrezuelo" data-deporte="Baloncesto" data-nivel="Internacional"
+                        data-experiencia="28 años" data-partidos="952" data-formacion="Curso de árbitro territorial">Ver ficha</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col elemento">
+                <div class="card card-competicion h-100 shadow-sm text-center">
+                    <div class="card-body">
+                        <h5 class="card-title">Carlos Bernardes</h5>
+                        <p class="card-text">Tenis - 8000</p>
+                        <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalArbitro"
+                        data-nombre="Carlos Bernardes" data-deporte="Tenis" data-nivel="Internacional"
+                        data-experiencia="40 años" data-partidos="8000" data-formacion="Curso de árbitro territorial">Ver ficha</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col elemento">
+                <div class="card card-competicion h-100 shadow-sm text-center">
+                    <div class="card-body">
+                        <h5 class="card-title">Ignacio García</h5>
+                        <p class="card-text">Balonmano - 1200</p>
+                        <button class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalArbitro"
+                        data-nombre="Ignacio García" data-deporte="Balonmano" data-nivel="Internacional"
+                        data-experiencia="20 años" data-partidos="1200" data-formacion="Formación arbitral IHF">Ver ficha</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!--Modal único de árbitro-->
+        <div class="modal fade" id="modalArbitro" tabindex="-1" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="arbNombre"></h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                    </div>
+                    <div class="modal-body">
+                        <p class="mb-1"><strong>Deporte: </strong><span id="arbDeporte"></span></p>
+                        <p class="mb-1"><strong>Nivel: </strong><span id="arbNivel"></span></p>
+                        <p class="mb-1"><strong>Experiencia: </strong><span id="arbExperiencia"></span></p>
+                        <p class="mb-1"><strong>Partidos arbitrados: </strong><span id="arbPartidos"></span></p>
+                        <p class="mb-1"><strong>Formación: </strong><span id="arbFormacion"></span></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
