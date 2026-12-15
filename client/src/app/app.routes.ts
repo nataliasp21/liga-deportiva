@@ -28,10 +28,10 @@ export const routes: Routes = [
   { path: 'login', component: LoginComponent },
   { path: 'registro', component: RegistroComponent },
   //Páginas por rol: el guard solo deja pasar si el usuario tiene ese rol
-  /*{ path: 'administrador', component: IndexAdministradorComponent, canActivate: [rolGuard], data: { rol: 'admin' } },
+  { path: 'administrador', component: IndexAdministradorComponent, canActivate: [rolGuard], data: { rol: 'admin' } },
   { path: 'usuario', component: IndexUsuarioComponent, canActivate: [rolGuard], data: { rol: 'normal' } },
   { path: 'capitan', component: IndexCapitanComponent, canActivate: [rolGuard], data: { rol: 'capitan' } },
-  { path: 'arbitro', component: IndexArbitroComponent, canActivate: [rolGuard], data: { rol: 'arbitro' } },*/
+  { path: 'arbitro', component: IndexArbitroComponent, canActivate: [rolGuard], data: { rol: 'arbitro' } },
    //Si se introduce una ruta que no existe, redirige al inicio.
   { path: '**', redirectTo: '' }
 ];

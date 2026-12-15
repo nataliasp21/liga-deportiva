@@ -1,5 +1,6 @@
-import { Component } from '@angular/core';
-import { RouterLink, RouterLinkActive } from '@angular/router';
+import { Component, inject } from '@angular/core';
+import { Router, RouterLink, RouterLinkActive } from '@angular/router';
+import { UsuariosService } from '../../services/usuarios.service';
 
 @Component({
   selector: 'app-menu',
@@ -9,5 +10,13 @@ import { RouterLink, RouterLinkActive } from '@angular/router';
   styleUrl: './menu.component.css'
 })
 export class MenuComponent {
+  private usuarios = inject(UsuariosService);
+  private router = inject(Router);
 
+  get sesion() { return this.usuarios.obtenerSesion(); }
+
+  salir(): void {
+    this.usuarios.cerrarSesion();
+    this.router.navigate(['/']);
+  }
 }

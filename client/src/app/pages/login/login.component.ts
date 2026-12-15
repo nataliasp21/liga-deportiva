@@ -1,6 +1,7 @@
-import { Component } from '@angular/core';
+import { Component, inject } from '@angular/core';
 import { FormsModule } from '@angular/forms';
-import { RouterLink } from '@angular/router';
+import { Router, RouterLink } from '@angular/router';
+import { UsuariosService } from '../../services/usuarios.service';
 
 @Component({
   selector: 'app-login',
@@ -9,14 +10,27 @@ import { RouterLink } from '@angular/router';
   templateUrl: './login.component.html',
   styleUrl: './login.component.css'
 })
-
 export class LoginComponent {
+  private usuariosService = inject(UsuariosService);
+  private router = inject(Router);
+
   usuario = '';
   password = '';
   error = '';
 
-  //Se ejecuta al pulsar el botón
+  // Página a la que vamos según el tipo de usuario
+  private rutas: Record<string, string> = {
+    admin: '/administrador', normal: '/usuario', capitan: '/capitan', arbitro: '/arbitro'
+  };
+
   iniciarSesion(): void {
-    console.log('Iniciar sesión con', this.usuario);
+    this.error = '';
+    this.usuariosService.login(this.usuario, this.password).subscribe({
+      next: (u) => {
+        this.usuariosService.guardarSesion(u);
+        this.router.navigate([this.rutas[u.tipo]]);
+      },
+      error: (e) => { this.error = e.error?.mensaje || 'No se pudo conectar con el servidor'; }
+    });
   }
 }
