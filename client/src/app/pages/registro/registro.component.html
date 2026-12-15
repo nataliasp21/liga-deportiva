@@ -1,1 +1,44 @@
-<p>registro works!</p>
+<main class="container my-5">
+  <div class="row justify-content-center">
+    <div class="col-md-8 col-lg-5">
+      <h1 class="h3 mb-4 text-center">Crear cuenta</h1>
+      <form (ngSubmit)="registrar()">
+        <div class="mb-3">
+          <label for="usuario" class="form-label">Usuario</label>
+          <input type="text" class="form-control" id="usuario" name="usuario" [(ngModel)]="usuario" required>
+        </div>
+        <div class="mb-3">
+          <label for="email" class="form-label">Correo electrónico</label>
+          <input type="email" class="form-control" id="email" name="email" [(ngModel)]="email" required>
+        </div>
+        <div class="mb-3">
+          <label for="password" class="form-label">Contraseña (mínimo 8 caracteres)</label>
+          <input type="password" class="form-control" id="password" name="password" [(ngModel)]="password" minlength="6" required>
+        </div>
+        <div class="mb-3">
+          <label for="tipo" class="form-label">Tipo de usuario</label>
+          <select class="form-select" id="tipo" name="tipo" [(ngModel)]="tipo">
+            <option value="normal">Usuario</option>
+            <option value="capitan">Capitán o capitana</option>
+            <option value="arbitro">Árbitro</option>
+            <option value="admin">Administrador</option>
+          </select>
+        </div>
+        <div class="mb-3">
+          <label for="equipo" class="form-label">Equipo (si tienes)</label>
+          <select class="form-select" id="equipo" name="equipo" [(ngModel)]="equipo">
+            <option value="">Sin equipo</option>
+            <option>Los Full Stack FC</option>
+            <option>Ctrl + Alt + Gol</option>
+            <option>Los Bug Busters</option>
+            <option>Pista y Código</option>
+          </select>
+        </div>
+        @if (mensaje) { <div class="alert alert-success">{{ mensaje }}</div> }
+        @if (error) { <div class="alert alert-danger">{{ error }}</div> }
+        <button type="submit" class="btn btn-warning w-100">Registrarme</button>
+      </form>
+      <p class="text-center mt-3">¿Ya tienes cuenta? <a routerLink="/login">Inicia sesión</a></p>
+    </div>
+  </div>
+</main>

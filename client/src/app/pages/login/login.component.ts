@@ -1,12 +1,22 @@
 import { Component } from '@angular/core';
+import { FormsModule } from '@angular/forms';
+import { RouterLink } from '@angular/router';
 
 @Component({
   selector: 'app-login',
   standalone: true,
-  imports: [],
+  imports: [FormsModule, RouterLink],
   templateUrl: './login.component.html',
   styleUrl: './login.component.css'
 })
-export class LoginComponent {
 
+export class LoginComponent {
+  usuario = '';
+  password = '';
+  error = '';
+
+  //Se ejecuta al pulsar el botón
+  iniciarSesion(): void {
+    console.log('Iniciar sesión con', this.usuario);
+  }
 }
